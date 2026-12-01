@@ -1,6 +1,8 @@
 # jj44pna
 
-`jj44pna` is a KSHELL-format interaction for the `f5/2 p3/2 p1/2 g9/2` model space outside a `56Ni` core.
+`jj44pna` is a KSHELL-format interaction for the `f5/2 p3/2 p1/2 g9/2` model space. The file header specifies a `56Ni` core.
+
+**Like-particle interaction only:** all 204 proton-neutron two-body matrix elements (TBMEs) in the file are zero. The interaction is intended for `Z = 28` isotopes (valence neutrons) and `N = 50` isotones (valence protons). It should not be used as is for nuclei in which both the proton and neutron spaces are partially filled.
 
 ## Orbital Space
 
@@ -36,11 +38,31 @@ The local KSHELL header says:
 ../bin/nushell2snt.py jj44pn.sp jj44pna.int  in proton-neutron formalism
 ```
 
-The header does not name a paper. Midtboe's dissertation links the `JJ44PNA` interaction parameters to Lisetskiy, Brown, Horoi, and Grawe's `T = 1` effective-interaction work in the `f5/2 p3/2 p1/2 g9/2` model space. The dissertation also notes that `CA48MH2` is obtained from `CA48MH1` by replacing the neutron-neutron TBMEs with `JJ44PNA`-type parameters and modifying diagonal proton `0f7/2` matrix elements.
+The header does not name a paper. A comparison with Table I of Lisetskiy et al., Phys. Rev. C 70, 044314 (2004) identifies that paper as the source: all 65 proton-proton and 65 neutron-neutron TBMEs agree, after accounting for the phase from the ordering of the orbitals, and seven of the eight single-particle energies (SPEs) agree. The exception is described under [Neutron 0f5/2 SPE](#neutron-0f52-spe).
+
+The paper derives only the `T = 1` part of the interaction, with separate fits for `57Ni`-`78Ni` (neutrons) and `79Cu`-`100Sn` `N = 50` isotones (protons). The starting point is a Bonn-C `G` matrix with core-polarization corrections based on a `56Ni` core. The reported average deviations are 241 keV for neutrons and 124 keV for protons. The paper gives no proton-neutron interaction and describes combining the two Hamiltonians with one as the next step.
+
+Midtboe's dissertation also links the `JJ44PNA` parameters to this paper. The dissertation also notes that `CA48MH2` is obtained from `CA48MH1` by replacing the neutron-neutron TBMEs with `JJ44PNA`-type parameters and modifying diagonal proton `0f7/2` matrix elements.
 
 ## Notes
 
-The local file has proton and neutron spaces with the same orbital labels, but different proton and neutron SPEs.
+The file has proton and neutron spaces with the same orbital labels, but different proton and neutron SPEs and TBMEs, since the two sets were fitted separately.
+
+### Proton and neutron SPE references
+
+According to the caption of Fig. 3 in Lisetskiy et al., the neutron SPEs are relative to a `56Ni` core and the proton SPEs are relative to a `78Ni` core. The proton SPEs therefore already include the effect of a filled neutron `f5/2 p3/2 p1/2 g9/2` space (22 neutrons). Adding a proton-neutron interaction on top of a `56Ni` core without readjusting the proton SPEs would count this effect twice.
+
+### Neutron 0f5/2 SPE
+
+| Source | Neutron `0f5/2` SPE | Relative to `1p3/2` |
+| --- | ---: | ---: |
+| `jj44pna.snt` | -9.1534 MeV | 0.835 MeV |
+| Lisetskiy et al., Table I | -9.5134 MeV | 0.475 MeV |
+| Lisetskiy et al., Fig. 3 (`57Ni`) | - | 0.836 MeV |
+
+The value in the file is consistent with Fig. 3, which suggests that two digits are transposed in the value printed in Table I.
+
+### Checksum
 
 Local source checksum:
 

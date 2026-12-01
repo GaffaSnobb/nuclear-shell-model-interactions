@@ -14,7 +14,7 @@
 | [GXPF1](interactions/pf-shell/gxpf1/README.md) | pf shell | Z=20, N=20 | Proton and neutron particles in the full pf shell | Honma et al., Nucl. Phys. A 704, 134C (2002) |
 | [GXPF1A](interactions/pf-shell/gxpf1a/README.md) | pf shell | Z=20, N=20 | Revised GXPF1 interaction for neutron-rich pf-shell nuclei | Honma et al., Eur. Phys. J. A 25, 499 (2005) |
 | [JUN45](interactions/56ni-region/jun45/README.md) | 56Ni region / f5pg9 shell | Z=28, N=28 | Proton and neutron particles in f5/2, p, and g9/2 orbitals | Honma et al., Phys. Rev. C 80, 064323 (2009) |
-| [JJ44PNA](interactions/56ni-region/jj44pna/README.md) | 56Ni region / f5pg9 shell | Z=28, N=28 | Proton and neutron particles in f5/2, p, and g9/2 orbitals | Lisetskiy et al., Phys. Rev. C 70, 044314 (2004) |
+| [JJ44PNA](interactions/56ni-region/jj44pna/README.md) | 56Ni region / f5pg9 shell | Z=28, N=28 | Like-particle (pp and nn) interaction in f5/2, p, and g9/2 orbitals; all pn TBMEs are zero | Lisetskiy et al., Phys. Rev. C 70, 044314 (2004) |
 | [CA40FPG](interactions/56ni-region/ca40fpg/README.md) | 40Ca / 56Ni region full fpg | Z=20, N=20 | Reported NUSHELLX full-fpg interaction; no local KSHELL file found | Larsen et al., Phys. Rev. C 97, 054329 (2018) |
 | [w](interactions/sd-shell/w/README.md) | sd shell | Z=8, N=8 | Proton and neutron particles in the sd shell above 16O | Brown and Wildenthal, Annu. Rev. Nucl. Part. Sci. 38, 29 (1988) |
 | [usda](interactions/sd-shell/usda/README.md) | sd shell | Z=8, N=8 | Proton and neutron particles in the sd shell above 16O | Brown and Richter, Phys. Rev. C 74, 034315 (2006) |
