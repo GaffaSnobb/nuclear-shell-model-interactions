@@ -54,6 +54,8 @@ Midtboe's dissertation gives useful secondary provenance: it describes `CA48MH1`
 
 ## Notes
 
+Two versions of the NuShellX file `ca48mh1.int` exist. The earlier one, included here, has the neutron `0g9/2` single-particle energy at `-1.795 MeV`. The copy in the current official NuShellX@MSU distribution has the same two-body matrix elements but sets that energy to `2.952 MeV`, with the header comment "adjusted g9/2 spe to do better around ni68"; it keeps the `-1.795 MeV` line commented out and adds "based on CD-Bonn 3rd order". The current official `ca48mh1` is therefore what this repository calls [ca48mh11](../ca48mh11/README.md), not this entry.
+
 This is the base `ca48mh1` member in the local `ca48mh*` group. Compared with `ca48mh11` and `ca48mh1g`, it keeps the neutron `0g9/2` SPE at `-1.795 MeV`. The proton SPEs are shared across the local `ca48mh*` files.
 
 In the `70Ni` calculations discussed in Midtboe's dissertation, `CA48MH1` was modified by raising the neutron `0g9/2` SPE to `+1.7 MeV`; that local variant is documented separately as `ca48mh1g`.
@@ -80,7 +82,7 @@ Local source checksum:
 
 NuShellX format (from a NuShellX@MSU `sps` folder):
 
-- [files/nushellx/ca48mh1.int](files/nushellx/ca48mh1.int): Proton-neutron format, 369 TBMEs, header "jj34 hamiltonian from Morten Hjorth-Jensen  Jan 2012". This is the source of `ca48mh1.snt` (same SPEs; TBMEs agree after the format normalisation factors). The copy in the current official NuShellX distribution differs from this one.
+- [files/nushellx/ca48mh1.int](files/nushellx/ca48mh1.int): Proton-neutron format, 369 TBMEs, header "jj34 hamiltonian from Morten Hjorth-Jensen  Jan 2012". This is the source of `ca48mh1.snt` (same SPEs; TBMEs agree after the format normalisation factors). This is the earlier version of the file; the current official NuShellX copy has a different neutron `0g9/2` energy (see Notes).
 - [files/nushellx/ca48pn.sp](files/nushellx/ca48pn.sp) (model space)
 
 ## Citation

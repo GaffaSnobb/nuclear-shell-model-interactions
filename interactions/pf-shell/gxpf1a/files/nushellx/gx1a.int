@@ -1,14 +1,20 @@
-! the GXPF1 two-body matrix elements from
+! the GXPF1 two-body matrix elements are from
 ! M. Honma, T. Otsuka, B. A. Brown and T. Mizusaki, PRC69, 034335 (2004)
 ! For a given mass value they should be multiplied by (A/42)^-0.3
-! 1=f7/2, 2=p3/2, 3=f5/2, 4=p1/2 
-! the next line contains the spe
-! gx1a consists of change the following tbme
+! GXPF1A is from M. Honma, T. Otsuka, B. A. Brown, and T. Mizusaki, 
+! Eur. Phys. J. A 25, (Suppl. 1), 499 (2005).
+! starting with gx1, gx1a consists of changes for the following tbme
+! in order to have better effective single-particle energies around 52Ca
 ! 1  1  1  1    0  1  from -2.439 to -2.239
 ! 3  3  4  4    0  1  from -0.809 to -0.309
 ! 3  4  3  4    2  1  from -0.447 to -0.502
 ! 3  4  3  4    3  1  from -0.152 to  0.488
 ! 4  4  4  4    0  1  from  0.238 to  0.053
+! 1=f7/2, 2=p3/2, 3=f5/2, 4=p1/2 
+! there are 195 tbme
+! the - sign on 195 tells oxbash and nushellx that the tbme have a mass 
+! dependence of the form [(40+n)/(42)]^(-0.3) where n is the number of valence nucleons
+!
 -195   -8.6240   -5.6793  -1.3829   -4.1370  40. 42. 0.3
   1  1  1  1    1  0  -1.2838
   1  1  1  1    3  0  -0.8418

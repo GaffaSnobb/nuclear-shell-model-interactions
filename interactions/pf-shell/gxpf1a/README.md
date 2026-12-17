@@ -61,7 +61,7 @@ f48757b1bd8a7c588d824b2298708f4028811e2d  gxpf1a.snt
 
 NuShellX format (from a NuShellX@MSU `sps` folder):
 
-- [files/nushellx/gx1a.int](files/nushellx/gx1a.int): isospin 195 TBME; header lists the 5 changes but the quoted 'from' values are mis-assigned (actual GX1 values: (4444;01) -0.4469, (3434;21) -0.1519, (3434;31) 0.2383; the 'to' values are correct)
+- [files/nushellx/gx1a.int](files/nushellx/gx1a.int): isospin 195 TBME; header lists the 5 changes but the quoted 'from' values are mis-assigned (actual GX1 values: (4444;01) -0.4469, (3434;21) -0.1519, (3434;31) 0.2383; the 'to' values are correct) This is the copy from the current official NuShellX@MSU distribution; its matrix elements and single-particle energies are identical to older copies, which only lack some header comments.
 - [files/nushellx/gx1apn.int](files/nushellx/gx1apn.int): pn expansion
 - [files/nushellx/fp.sp](files/nushellx/fp.sp) (model space)
 - [files/nushellx/fppn.sp](files/nushellx/fppn.sp) (model space)

@@ -54,6 +54,8 @@ Midtboe's dissertation gives useful secondary provenance for the family: it desc
 
 ## Notes
 
+The single-particle energies of `ca48mh11.snt` are those of `ca48mh1.int` in the current official NuShellX@MSU distribution, where the neutron `0g9/2` energy was set to `2.952 MeV` with the comment "adjusted g9/2 spe to do better around ni68". This entry therefore corresponds to the current official `ca48mh1`, while [ca48mh1](../ca48mh1/README.md) corresponds to the earlier version of that file.
+
 `ca48mh11` uses the same active orbitals as `ca48mh1`, and the same proton SPEs. Relative to `ca48mh1`, the neutron `0g9/2` SPE is moved from `-1.795 MeV` to `2.952 MeV` in the copied file.
 
 The dissertation discusses the `CA48MH1` family mainly through the `CA48MH1G` variant used for `70Ni`, where the neutron `0g9/2` SPE is shifted to `+1.7 MeV`.

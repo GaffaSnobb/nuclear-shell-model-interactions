@@ -73,7 +73,7 @@ The 2008 paper discusses observables for USDA and USDB. The Hamiltonians were in
 
 NuShellX format (from a NuShellX@MSU `sps` folder):
 
-- [files/nushellx/usdb.int](files/nushellx/usdb.int): Isospin format, 63 TBMEs, SPE 2.1117/-3.9257/-3.2079. The negative count (-63) tells OXBASH/NuShellX to apply the [18/(16+n)]^0.3 mass scaling. Header 'depmas=0.30 lincom=56'.
+- [files/nushellx/usdb.int](files/nushellx/usdb.int): Isospin format, 63 TBMEs, SPE 2.1117/-3.9257/-3.2079. The negative count (-63) tells OXBASH/NuShellX to apply the [18/(16+n)]^0.3 mass scaling. Header cites Brown and Richter (2006) and gives 'depmas=0.30 lincom=56', rms = 0.1306. This is the copy from the current official NuShellX@MSU distribution; its matrix elements and single-particle energies are identical to older copies, which only lack some header comments.
 - [files/nushellx/usdbpn.int](files/nushellx/usdbpn.int): pn expansion of usdb.int (-218 entries, same scaling parameters). pp block identical to usdb.int.
 - [files/nushellx/sd.sp](files/nushellx/sd.sp) (model space)
 - [files/nushellx/sdpn.sp](files/nushellx/sdpn.sp) (model space)
