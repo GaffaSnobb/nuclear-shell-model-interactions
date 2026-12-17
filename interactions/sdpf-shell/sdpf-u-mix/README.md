@@ -51,6 +51,8 @@ SDPF-U-MIX is distinct from [SDPF-MU](../sdpf-mu/README.md), [SDPFSDG-MU](../../
 
 No matching KSHELL interaction file was found in the local interaction collection. This entry documents the published interaction; no raw file is included.
 
+The NuShellX@MSU interaction library was checked as well. Its `sdpfu.int` and `sdpfusi.int` are labelled as the SDPF-U and SDPF-U-SI interactions of Nowacki and Poves (2009), not SDPF-U-MIX, and no file there is named for SDPF-U-MIX.
+
 ## Citation
 
 Cite Caurier, Nowacki, and Poves (2014) for the SDPF-U-MIX construction and Nowacki and Poves (2009) for SDPF-U. Record the exact file version, conversion source, and calculation truncation when using an interaction file.

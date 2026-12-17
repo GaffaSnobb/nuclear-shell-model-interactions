@@ -30,7 +30,8 @@ source_publication:
 file_provenance:
   local_source: /Applications/kshell/snt/usdb.snt
   header_notes:
-    - local header text says USDA sd shell from sd.sp usda.int
-    - copied file differs from usda.snt and has USDB single-particle energies and TBMEs
+    - first comment line corrected in this repository from "USDA sd shell from sd.sp usda.int" to "USDB sd shell from sd.sp usdb.int"
+    - file therefore differs in that one line from the usdb.snt shipped with KSHELL; numerical content unchanged
+    - single-particle energies and T=1 TBMEs agree with the NuShellX file usdb.int
     - header cites W. A. Richter, S. Mkhize, and B. Alex Brown, Phys. Rev. C 78, 064302 (2008)
 status: initial-entry

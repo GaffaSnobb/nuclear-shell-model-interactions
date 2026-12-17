@@ -20,16 +20,11 @@ formats:
   kshell:
     - files/kshell/ca48mh2g.snt
 source_publication:
-  status: inferred-from-model-space-literature
-  note: local header names ca48pn.sp and ca48mh2.int but does not name a source publication
-  authors:
-    - O. Sorlin et al.
-  title: "^{68}_{28}Ni_{40}: Magicity versus Superfluidity"
-  journal: Phys. Rev. Lett.
-  volume: 88
-  page: 092501
-  year: 2002
-  doi: 10.1103/PhysRevLett.88.092501
+  status: unpublished-unconfirmed
+  note: >-
+    no publication known; variant of the unpublished ca48mh1 Hamiltonian of
+    M. Hjorth-Jensen (2012); the NuShellX file ca48mh2.int was not available
+    for checking, so who made the ca48mh2 modifications is not confirmed
 file_provenance:
   local_source: /Applications/kshell/snt/ca48mh2g.snt
   sha1: 7bd10ba29a5ad80532c6362968a13c3b3760af27

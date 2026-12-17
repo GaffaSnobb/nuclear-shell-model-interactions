@@ -40,7 +40,7 @@ The local KSHELL header says:
 
 No paper title, DOI, or author list is included in the header. The file is therefore documented here as a local KSHELL conversion of the NuShellX-style `ca48pn.sp` and `ca48mh2.int` inputs.
 
-The model space matches the `48Ca`-core `fpg9/2` space commonly described in the literature around the Sorlin et al. `fpg` interaction. The exact origin of the local `ca48mh2` file label is not established from the KSHELL header or from a public exact-name search.
+The model space is the `48Ca`-core `fpg9/2` space also used with the Sorlin et al. `fpg` interaction. The parent interaction [ca48mh1](../ca48mh1/README.md) is an unpublished Hamiltonian by M. Hjorth-Jensen (2012), as stated in the header of the NuShellX file `ca48mh1.int`. The NuShellX file `ca48mh2.int` was not available for checking, so the author and date of the `ca48mh2` modifications are not confirmed here.
 
 Midtboe's dissertation describes `CA48MH2` as a variant of `CA48MH1` where the neutron-neutron TBMEs are replaced by `JJ44PNA`-type parameters and diagonal proton `0f7/2` matrix elements are modified using the `54Fe` spectrum.
 
@@ -58,7 +58,7 @@ Local source checksum:
 
 ## Relevant Literature
 
-- O. Sorlin et al., "`^{68}_{28}Ni_{40}: Magicity versus Superfluidity`," Phys. Rev. Lett. 88, 092501 (2002). Standard literature trail for the `48Ca`-core `fpg` interaction family; not named in the local `ca48mh2.snt` header. DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501)
+- O. Sorlin et al., "`^{68}_{28}Ni_{40}: Magicity versus Superfluidity`," Phys. Rev. Lett. 88, 092501 (2002). Background on the `48Ca`-core `fpg9/2` model space; a different interaction, not the source of this file. DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501)
 - A. Poves, J. Sanchez-Solano, E. Caurier, and F. Nowacki, "Shell model study of the isobaric chains A=50, A=51 and A=52," Nucl. Phys. A 694, 157-198 (2001). Source for the KB3G/full-`pf` interaction ingredients cited in the `fpg` literature. DOI: [10.1016/S0375-9474(01)00967-8](https://doi.org/10.1016/S0375-9474(01)00967-8)
 - S. Kahana, H. C. Lee, and C. K. Scott, "Effect of Woods-Saxon Wave Functions on the Calculation of A=18, 206, 210 Spectra with a Realistic Interaction," Phys. Rev. 180, 956-966 (1969). Cited in the `fpg` literature for cross-shell two-body matrix elements involving `g9/2`. DOI: [10.1103/PhysRev.180.956](https://doi.org/10.1103/PhysRev.180.956)
 - M. Hjorth-Jensen, T. T. S. Kuo, and E. Osnes, "Realistic effective interactions for nuclear systems," Phys. Rep. 261, 125-270 (1995). General background for realistic shell-model effective interactions. DOI: [10.1016/0370-1573(95)00012-6](https://doi.org/10.1016/0370-1573(95)00012-6)
@@ -73,4 +73,4 @@ Local source checksum:
 
 ## Citation
 
-For calculations using this exact file, record the local file name and checksum. Until the exact NuShellX `ca48mh2` label provenance is resolved, cite the `48Ca`-core `fpg` interaction literature beginning with Sorlin et al., Phys. Rev. Lett. 88, 092501 (2002), DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501).
+No publication introducing this interaction is known. Cite a paper that used it under this name, for example Larsen et al., Phys. Rev. C 97, 054329 (2018), DOI: [10.1103/PhysRevC.97.054329](https://doi.org/10.1103/PhysRevC.97.054329), and note that it is a variant of the unpublished `ca48mh1` Hamiltonian of M. Hjorth-Jensen from the NuShellX@MSU interaction library. Sorlin et al., Phys. Rev. Lett. 88, 092501 (2002) describes a different interaction in the same model space and should not be cited as the source. For calculations using this exact file, also record the file name and checksum.

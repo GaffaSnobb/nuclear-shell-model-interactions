@@ -40,7 +40,15 @@ The local KSHELL header says:
 
 No paper title, DOI, or author list is included in the header. The file is therefore documented here as a local KSHELL conversion of the NuShellX-style `ca48pn.sp` and `ca48mh1.int` inputs.
 
-The model space matches the `48Ca`-core `fpg9/2` space commonly described in the literature around the Sorlin et al. `fpg` interaction: proton `pf` orbitals, neutron `1p3/2`, `0f5/2`, `1p1/2`, and `0g9/2`, with the neutron `0f7/2` orbital frozen into the `N=28` core. The exact origin of the local `ca48mh1` file label is not established from the KSHELL header or from a public exact-name search.
+The NuShellX@MSU source file `ca48mh1.int` names its origin in its first comment line:
+
+```text
+jj34 hamiltonian from Morten Hjorth-Jensen  Jan 2012
+```
+
+The NuShellX reference list `label.dat` gives the same attribution ("From Morten Hjorth-Jensen Jan 2012"). Neither names a publication, so the interaction is treated here as an unpublished Hamiltonian by M. Hjorth-Jensen, distributed with the NuShellX@MSU interaction library. `ca48mh1.snt` was checked against `ca48mh1.int`: all 8 single-particle energies and all 369 two-body matrix elements agree once the proton-neutron normalisation factors of the format conversion are taken into account.
+
+The model space is the `48Ca`-core `fpg9/2` space also used with the Sorlin et al. `fpg` interaction, but that interaction is not the source of this file.
 
 Midtboe's dissertation gives useful secondary provenance: it describes `CA48MH1` as a `48Ca`-core interaction calculated by Morten Hjorth-Jensen, included in the NuShellX@MSU interaction library, and based on many-body perturbation theory rather than direct tuning to experimental data.
 
@@ -58,7 +66,7 @@ Local source checksum:
 
 ## Relevant Literature
 
-- O. Sorlin et al., "`^{68}_{28}Ni_{40}: Magicity versus Superfluidity`," Phys. Rev. Lett. 88, 092501 (2002). Standard literature trail for the `48Ca`-core `fpg` interaction family; not named in the local `ca48mh1.snt` header. DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501)
+- O. Sorlin et al., "`^{68}_{28}Ni_{40}: Magicity versus Superfluidity`," Phys. Rev. Lett. 88, 092501 (2002). Background on the `48Ca`-core `fpg9/2` model space; a different interaction, not the source of this file. DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501)
 - A. Poves, J. Sanchez-Solano, E. Caurier, and F. Nowacki, "Shell model study of the isobaric chains A=50, A=51 and A=52," Nucl. Phys. A 694, 157-198 (2001). Source for the KB3G/full-`pf` interaction ingredients cited in the `fpg` literature. DOI: [10.1016/S0375-9474(01)00967-8](https://doi.org/10.1016/S0375-9474(01)00967-8)
 - S. Kahana, H. C. Lee, and C. K. Scott, "Effect of Woods-Saxon Wave Functions on the Calculation of A=18, 206, 210 Spectra with a Realistic Interaction," Phys. Rev. 180, 956-966 (1969). Cited in the `fpg` literature for cross-shell two-body matrix elements involving `g9/2`. DOI: [10.1103/PhysRev.180.956](https://doi.org/10.1103/PhysRev.180.956)
 - M. Hjorth-Jensen, T. T. S. Kuo, and E. Osnes, "Realistic effective interactions for nuclear systems," Phys. Rep. 261, 125-270 (1995). General background for realistic shell-model effective interactions. DOI: [10.1016/0370-1573(95)00012-6](https://doi.org/10.1016/0370-1573(95)00012-6)
@@ -72,4 +80,4 @@ Local source checksum:
 
 ## Citation
 
-For calculations using this exact file, record the local file name and checksum. Until the exact NuShellX `ca48mh1` label provenance is resolved, cite the `48Ca`-core `fpg` interaction literature beginning with Sorlin et al., Phys. Rev. Lett. 88, 092501 (2002), DOI: [10.1103/PhysRevLett.88.092501](https://doi.org/10.1103/PhysRevLett.88.092501).
+There is no publication introducing this interaction. Cite it as the unpublished `ca48mh1` Hamiltonian of M. Hjorth-Jensen (2012) from the NuShellX@MSU interaction library, together with B. A. Brown and W. D. M. Rae, Nucl. Data Sheets 120, 115 (2014), DOI: [10.1016/j.nds.2014.07.022](https://doi.org/10.1016/j.nds.2014.07.022), and a paper that used it under this name, for example Larsen et al., Phys. Rev. C 97, 054329 (2018), DOI: [10.1103/PhysRevC.97.054329](https://doi.org/10.1103/PhysRevC.97.054329). For the method, cite Hjorth-Jensen, Kuo, and Osnes, Phys. Rep. 261, 125 (1995), DOI: [10.1016/0370-1573(95)00012-6](https://doi.org/10.1016/0370-1573(95)00012-6). For calculations using this exact file, also record the file name and checksum.

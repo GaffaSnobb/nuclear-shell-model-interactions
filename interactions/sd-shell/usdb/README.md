@@ -27,7 +27,7 @@ Core: Z=8, N=8
 
 ## Provenance
 
-The local KSHELL file is named `usdb.snt` and has USDB single-particle energies and matrix elements, but its header text still says `USDA sd shell from sd.sp usda.int`. The file nevertheless differs from `usda.snt`. The USDA/USDB Hamiltonians were introduced in Brown and Richter, Phys. Rev. C 74, 034315 (2006), and the local header cites Richter, Mkhize, and Brown, Phys. Rev. C 78, 064302 (2008).
+The KSHELL file `usdb.snt` has the USDB single-particle energies and matrix elements. Its first comment line has been corrected in this repository (see Notes), so the file is no longer byte-identical to the `usdb.snt` shipped with KSHELL. The USDA/USDB Hamiltonians were introduced in Brown and Richter, Phys. Rev. C 74, 034315 (2006), and the local header cites Richter, Mkhize, and Brown, Phys. Rev. C 78, 064302 (2008).
 
 ## Notes
 
@@ -37,13 +37,19 @@ USDA and USDB are companion fits from the same Brown-Richter work. They should n
 
 Midtboe's dissertation summarizes the Brown-Richter fit as using 608 `sd`-shell states. It describes USDB as the higher-parameter fit using 56 linear combinations of the interaction parameters, with an rms deviation of about `130 keV` between calculated and experimental energies. The dissertation notes this as a different bias-variance tradeoff compared with USDA.
 
-The copied local file is named `usdb.snt`, but its first header line says:
+The `usdb.snt` shipped with KSHELL carries a stale first comment line copied from USDA:
 
 ```text
-USDA sd shell from  sd.sp usda.int
+! USDA sd shell from  sd.sp usda.int
 ```
 
-This appears to be stale or copied header text. The file differs from `usda.snt`; for example the `0d3/2` SPE is `2.1117 MeV` in `usdb.snt`, compared with `1.9798 MeV` in `usda.snt`.
+In this repository that line has been corrected to:
+
+```text
+! USDB sd shell from  sd.sp usdb.int
+```
+
+Only this comment line was changed, so the file differs from the KSHELL copy in that one line and has a different checksum; all numerical content is untouched. The content is USDB: for example the `0d3/2` SPE is `2.1117 MeV`, compared with `1.9798 MeV` in `usda.snt`, and the single-particle energies and T=1 two-body matrix elements agree with the NuShellX file `usdb.int`.
 
 The local file header cites:
 
