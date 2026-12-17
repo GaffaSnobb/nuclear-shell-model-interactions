@@ -19,6 +19,9 @@ valence_space:
 formats:
   kshell:
     - files/kshell/ca48mh1.snt
+  nushellx:
+    - files/nushellx/ca48mh1.int
+    - files/nushellx/ca48pn.sp
 source_publication:
   status: unpublished
   note: >-

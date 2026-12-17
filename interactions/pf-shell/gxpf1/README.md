@@ -59,6 +59,13 @@ Local source checksum:
 
 - [files/kshell/gxpf1.snt](files/kshell/gxpf1.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/gx1.int](files/nushellx/gx1.int): isospin 195 TBME, SPE -8.624 -5.6793 -1.3829 -4.137, (A/42)^-0.3
+- [files/nushellx/gx1pn.int](files/nushellx/gx1pn.int): pn expansion
+- [files/nushellx/fp.sp](files/nushellx/fp.sp) (model space)
+- [files/nushellx/fppn.sp](files/nushellx/fppn.sp) (model space)
+
 ## Citation
 
 For calculations using this exact file, cite the local file name and checksum together with the Honma-Otsuka-Brown-Mizusaki `GXPF1` literature.

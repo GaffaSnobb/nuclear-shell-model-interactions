@@ -17,6 +17,13 @@ valence_space:
 formats:
   kshell:
     - files/kshell/w.snt
+  nushellx:
+    - files/nushellx/w.int
+    - files/nushellx/wpn.int
+    - files/nushellx/sdpfw.int
+    - files/nushellx/sdpfwpn.int
+    - files/nushellx/sd.sp
+    - files/nushellx/sdpn.sp
 source_publication:
   authors:
     - B. A. Brown

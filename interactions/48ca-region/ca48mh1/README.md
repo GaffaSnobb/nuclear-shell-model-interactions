@@ -78,6 +78,11 @@ Local source checksum:
 
 - [files/kshell/ca48mh1.snt](files/kshell/ca48mh1.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/ca48mh1.int](files/nushellx/ca48mh1.int): Proton-neutron format, 369 TBMEs, header "jj34 hamiltonian from Morten Hjorth-Jensen  Jan 2012". This is the source of `ca48mh1.snt` (same SPEs; TBMEs agree after the format normalisation factors). The copy in the current official NuShellX distribution differs from this one.
+- [files/nushellx/ca48pn.sp](files/nushellx/ca48pn.sp) (model space)
+
 ## Citation
 
 There is no publication introducing this interaction. Cite it as the unpublished `ca48mh1` Hamiltonian of M. Hjorth-Jensen (2012) from the NuShellX@MSU interaction library, together with B. A. Brown and W. D. M. Rae, Nucl. Data Sheets 120, 115 (2014), DOI: [10.1016/j.nds.2014.07.022](https://doi.org/10.1016/j.nds.2014.07.022), and a paper that used it under this name, for example Larsen et al., Phys. Rev. C 97, 054329 (2018), DOI: [10.1103/PhysRevC.97.054329](https://doi.org/10.1103/PhysRevC.97.054329). For the method, cite Hjorth-Jensen, Kuo, and Osnes, Phys. Rep. 261, 125 (1995), DOI: [10.1016/0370-1573(95)00012-6](https://doi.org/10.1016/0370-1573(95)00012-6). For calculations using this exact file, also record the file name and checksum.

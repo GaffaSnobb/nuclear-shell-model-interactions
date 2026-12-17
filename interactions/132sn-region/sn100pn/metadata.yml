@@ -21,6 +21,14 @@ valence_space:
 formats:
   kshell:
     - files/kshell/sn100pn.snt
+  nushellx:
+    - files/nushellx/sn100pp.int
+    - files/nushellx/sn100nn.int
+    - files/nushellx/sn100pn.int
+    - files/nushellx/sn100co.int
+    - files/nushellx/jj55pna.int
+    - files/nushellx/jj55.sp
+    - files/nushellx/jj55pn.sp
 source_publication:
   authors:
     - B. A. Brown

@@ -19,6 +19,11 @@ valence_space:
 formats:
   kshell:
     - files/kshell/jun45.snt
+  nushellx:
+    - files/nushellx/jun45.int
+    - files/nushellx/jun45pn.int
+    - files/nushellx/jj44.sp
+    - files/nushellx/jj44pn.sp
 source_publication:
   authors:
     - M. Honma

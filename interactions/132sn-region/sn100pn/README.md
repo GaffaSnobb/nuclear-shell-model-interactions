@@ -66,6 +66,16 @@ The interaction physics is attributed to Brown et al. (2005). The exact `sn100pn
 
 - [files/kshell/sn100pn.snt](files/kshell/sn100pn.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/sn100pp.int](files/nushellx/sn100pp.int): pp T=1 part, 160 TBME, proton SPEs 0.8072 1.5623 3.3160 3.2238 3.6051 (g7 d5 d3 s1 h11). Identical to the pp block of sn132g. Older than the official-zip copy (only header comment differs: official adds '!pn').
+- [files/nushellx/sn100nn.int](files/nushellx/sn100nn.int): nn part, 160 TBME, 'based on sn132g6', 0.9 G + monopole; neutron SPEs -10.6089 -10.2893 -8.7167 -8.6944 -8.8152 (fit to 100Sn-132Sn BEs). Official zip version has different neutron SPEs ('n spe from jj45pnb.int'); the archive keeps the original 2005 SPEs, which are the ones in the repo's sn100pn.snt. TBMEs identical to jj45ann.int/ni78nn.int (orbit labels shifted).
+- [files/nushellx/sn100pn.int](files/nushellx/sn100pn.int): pn part, 862 lines (542 distinct TBME), no SPEs; identical to the pn block of sn132g. Official copy differs only by a '!pn' comment.
+- [files/nushellx/sn100co.int](files/nushellx/sn100co.int): Coulomb pp part 'based on sn132c.int', 160 TBME, no SPEs. Official copy differs only in header comment.
+- [files/nushellx/jj55pna.int](files/nushellx/jj55pna.int): Summed file (header lists spe_norm/tbme_norm: sn100nn scaled 0.9): pp = sn100pp+sn100co, nn = 0.9*sn100nn, pn = sn100pn (verified numerically, 0 mismatches). Three value columns per line; pn written with both T labels. Identical to the official-zip copy. The repo's sn100pn.snt is this file converted to KSHELL format (712 TBME equal, 150 pn TBME scaled by 1/sqrt(2), a format-convention factor).
+- [files/nushellx/jj55.sp](files/nushellx/jj55.sp) (model space)
+- [files/nushellx/jj55pn.sp](files/nushellx/jj55pn.sp) (model space)
+
 ## Citation
 
 B. A. Brown, N. J. Stone, J. R. Stone, I. S. Towner, and M. Hjorth-Jensen, "Magnetic moments of the 2+1 states around 132Sn," Phys. Rev. C 71, 044317 (2005). DOI: [10.1103/PhysRevC.71.044317](https://doi.org/10.1103/PhysRevC.71.044317)

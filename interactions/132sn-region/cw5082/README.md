@@ -44,7 +44,12 @@ The Warburton-Towner axial-charge paper later states that its shell-model intera
 
 ## Files
 
-No raw interaction file is included.
+No KSHELL file is included.
+
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/cw5082.int](files/nushellx/cw5082.int): 2122 lines; header keeps commented alternative SPE sets for 133Sn and 141Ce. Final SPEs -9.59581 -8.67553 -6.95519 -6.92783 -6.83792 | -0.895 -2.380 -0.890 -1.625 -1.160 -0.290. This is the interaction the repo's documentation-only cw5082 entry describes. Identical to official copy.
+- [files/nushellx/jj56pn.sp](files/nushellx/jj56pn.sp) (model space)
 
 ## Citation
 

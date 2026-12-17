@@ -58,6 +58,13 @@ The 2008 paper discusses observables for USDA and USDB. The Hamiltonians were in
 
 - [files/kshell/usda.snt](files/kshell/usda.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/usda.int](files/nushellx/usda.int): Isospin format, 63 TBMEs, SPE 1.9798/-3.9436/-3.0612. The negative count (-63) tells OXBASH/NuShellX to apply the [18/(16+n)]^0.3 mass scaling. Header 'depmas=0.30 lincom=30'.
+- [files/nushellx/usdapn.int](files/nushellx/usdapn.int): pn expansion of usda.int (-218 entries, same scaling parameters). pp block identical to usda.int.
+- [files/nushellx/sd.sp](files/nushellx/sd.sp) (model space)
+- [files/nushellx/sdpn.sp](files/nushellx/sdpn.sp) (model space)
+
 ## Citation
 
 B. Alex Brown and W. A. Richter, "New \"USD\" Hamiltonians for the sd shell," Phys. Rev. C 74, 034315 (2006). DOI: [10.1103/PhysRevC.74.034315](https://doi.org/10.1103/PhysRevC.74.034315)

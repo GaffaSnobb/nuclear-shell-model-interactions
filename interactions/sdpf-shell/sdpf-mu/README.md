@@ -61,6 +61,11 @@ Local source checksum:
 
 - [files/kshell/sdpf-mu.snt](files/kshell/sdpf-mu.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/sdpfmu.int](files/nushellx/sdpfmu.int): Isospin, 768 TBME, SPE d5 -3.9478, d3 1.64658, s1 -3.16354, f7 5.06310, f5 10.02201, p3 1.18417, p1 1.90327; mass scaling 16, 42, 0.3. A duplicate in content of the repository's KSHELL file sdpf-mu.snt (different format).
+- [files/nushellx/sdpf.sp](files/nushellx/sdpf.sp) (model space)
+
 ## Citation
 
 For calculations using this exact file, cite the local file name and checksum together with Utsuno et al., Phys. Rev. C 86, 051301(R) (2012).

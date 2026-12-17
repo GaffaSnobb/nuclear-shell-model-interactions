@@ -79,6 +79,13 @@ Local source checksum:
 
 - [files/kshell/jj44pna.snt](files/kshell/jj44pna.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/jj44pna.int](files/nushellx/jj44pna.int): pn format, 130 TBMEs (65 pp + 65 nn, no pn), proton SPEs -14.9381 -13.4374 -12.0436 -8.9047 (78Ni-core values), neutron SPEs -9.1534 -9.9883 -8.3608 -5.2546. Header: 'T=1 (pp and nn) interactions only', 'for the li.sps model space'. This is the NuShellX source of the repo's existing jj44pna.snt (same SPEs, incl. the -9.1534 neutron f5/2 value discussed in the repo README).
+- [files/nushellx/n50li.int](files/nushellx/n50li.int): Isospin-format file with only the proton (N = 50 isotone) set: 65 TBMEs, SPEs equal to the jj44pna proton SPEs. For use with jj44.sp for N = 50 isotones.
+- [files/nushellx/z28li.int](files/nushellx/z28li.int): Isospin-format file with only the neutron (Ni isotope) set: 65 TBMEs, SPEs equal to the jj44pna neutron SPEs (neutron f5/2 -9.1534).
+- [files/nushellx/jj44pn.sp](files/nushellx/jj44pn.sp) (model space)
+
 ## Citation
 
 For calculations using this exact file, cite the local file name and checksum. For the interaction family, cite Lisetskiy et al., Phys. Rev. C 70, 044314 (2004).

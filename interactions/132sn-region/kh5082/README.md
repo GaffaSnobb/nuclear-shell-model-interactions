@@ -46,7 +46,12 @@ This entry is useful for tracing the `CW/KH` interaction family, but it is not c
 
 ## Files
 
-No raw interaction file is included.
+No KSHELL file is included.
+
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/kh5082.int](files/nushellx/kh5082.int): 2101 TBME lines, SPEs -9.690 -8.728 -6.982 -6.631 -6.897 | -0.995 -2.480 -0.990 -1.725 -1.260 -0.390. This is the interaction the repo's documentation-only kh5082 entry describes (recipe in header matches). Header formula '(208/132**(1/3))' is a garbled (208/132)^(1/3). Identical to official copy.
+- [files/nushellx/jj56pn.sp](files/nushellx/jj56pn.sp) (model space)
 
 ## Citation
 

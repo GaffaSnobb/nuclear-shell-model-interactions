@@ -61,6 +61,13 @@ bab3bafbc12251c696cb20fc78253d0d7b85344b  jun45.snt
 
 - [files/kshell/jun45.snt](files/kshell/jun45.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/jun45.int](files/nushellx/jun45.int): Isospin formalism, 133 TBMEs, orbit order relabelled to 1=f5/2 2=p3/2 3=p1/2 4=g9/2 (commented-out original order line kept), -999 flag with 56/58/0.3 scaling.
+- [files/nushellx/jun45pn.int](files/nushellx/jun45pn.int): Proton-neutron expansion of jun45.int, same SPEs and scaling, orbit labels only.
+- [files/nushellx/jj44.sp](files/nushellx/jj44.sp) (model space)
+- [files/nushellx/jj44pn.sp](files/nushellx/jj44pn.sp) (model space)
+
 ## Citation
 
 For calculations using this exact file, cite the local file name and checksum together with Honma et al., Phys. Rev. C 80, 064323 (2009).

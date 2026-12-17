@@ -25,6 +25,9 @@ valence_space:
 formats:
   kshell:
     - files/kshell/sdpf-mu.snt
+  nushellx:
+    - files/nushellx/sdpfmu.int
+    - files/nushellx/sdpf.sp
 source_publication:
   authors:
     - Y. Utsuno

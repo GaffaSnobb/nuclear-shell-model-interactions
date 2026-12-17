@@ -19,6 +19,11 @@ valence_space:
 formats:
   kshell:
     - files/kshell/gxpf1a.snt
+  nushellx:
+    - files/nushellx/gx1a.int
+    - files/nushellx/gx1apn.int
+    - files/nushellx/fp.sp
+    - files/nushellx/fppn.sp
 source_publication:
   authors:
     - M. Honma

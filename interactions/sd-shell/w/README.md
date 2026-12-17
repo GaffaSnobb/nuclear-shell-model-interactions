@@ -61,6 +61,15 @@ The short name `w` appears to be a local interaction-library shorthand for the W
 
 - [files/kshell/w.snt](files/kshell/w.snt)
 
+NuShellX format (from a NuShellX@MSU `sps` folder):
+
+- [files/nushellx/w.int](files/nushellx/w.int): Isospin format, 63 TBMEs, SPE 1.6466/-3.9478/-3.1635 (d3/2,d5/2,s1/2). Header: 18/A^0.3 scaling, OXBASH SHSP.FOR note, 'ERROR CHANGED AUG 1988' for <d5/2 d3/2|d5/2 d3/2> J=2 T=1 = -0.2878, SPEs relative to 40Ca also quoted. T=1 TBMEs agree with the repo's KSHELL w.snt to 1e-7 (up to phase convention on swapped-orbit elements).
+- [files/nushellx/wpn.int](files/nushellx/wpn.int): Proton-neutron expansion of w.int (218 entries, CRLF line endings). The pp/nn blocks equal the w.int T=1 elements to within 0.005. The header notes two pn elements that were 'added' on May 6th 2008 (an earlier version was missing them).
+- [files/nushellx/sdpfw.int](files/nushellx/sdpfw.int): Same 63 USD TBMEs multiplied by (40/18)^0.3 = 1.2703 (measured ratio 1.2703 +- 0.003), so scaled to A=40. Orbit order d5/2,d3/2,s1/2 plus four fp orbits with SPE 0. Header says 'USD ... for A=40'.
+- [files/nushellx/sdpfwpn.int](files/nushellx/sdpfwpn.int): pn expansion of sdpfw.int on a 14-orbit sd-pf pn space. 218 entries, sd-only. pp block identical to sdpfw.int.
+- [files/nushellx/sd.sp](files/nushellx/sd.sp) (model space)
+- [files/nushellx/sdpn.sp](files/nushellx/sdpn.sp) (model space)
+
 ## Citation
 
 B. A. Brown and B. H. Wildenthal, "Status of the Nuclear Shell Model," Annu. Rev. Nucl. Part. Sci. 38, 29-66 (1988). DOI: [10.1146/annurev.ns.38.120188.000333](https://doi.org/10.1146/annurev.ns.38.120188.000333)

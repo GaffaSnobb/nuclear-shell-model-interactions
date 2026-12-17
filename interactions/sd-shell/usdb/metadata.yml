@@ -17,6 +17,11 @@ valence_space:
 formats:
   kshell:
     - files/kshell/usdb.snt
+  nushellx:
+    - files/nushellx/usdb.int
+    - files/nushellx/usdbpn.int
+    - files/nushellx/sd.sp
+    - files/nushellx/sdpn.sp
 source_publication:
   authors:
     - B. Alex Brown

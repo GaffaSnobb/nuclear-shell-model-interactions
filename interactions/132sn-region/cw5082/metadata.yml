@@ -23,6 +23,9 @@ formats:
   kshell:
     status: no-local-file
     repository_file: not included
+  nushellx:
+    - files/nushellx/cw5082.int
+    - files/nushellx/jj56pn.sp
 source_publication:
   authors:
     - W.-T. Chou

@@ -19,6 +19,11 @@ valence_space:
 formats:
   kshell:
     - files/kshell/jj44pna.snt
+  nushellx:
+    - files/nushellx/jj44pna.int
+    - files/nushellx/n50li.int
+    - files/nushellx/z28li.int
+    - files/nushellx/jj44pn.sp
 source_publication:
   authors:
     - A. F. Lisetskiy
